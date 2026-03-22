@@ -1,0 +1,213 @@
+#Pycharm Install
+IDE : 
+
+#Python Module
+
+math_opr.py
+def sum(a,b):
+    return a+b
+
+def diff(a,b):
+    return a-b
+
+def mult(a,b):
+    return a*b
+
+def div(a,b):
+    return a/b
+
+def sqr(a):
+    return a*a
+
+def cube(a):
+    return a*a*a
+
+def pow(a,b):
+    return a**b
+	
+-----------------------
+cal.py 
+from math_opr import sum,sqr
+
+
+res=sum(10,20)
+print(res)
+
+print(sqr(7))
+-------------------
+
+addtions_sub.py
+from math_opr import *
+
+print(sum(10,78))
+print(diff(10,78))
+
+======================================
+python installation 
+variable 
+operations on variables 
+input from user
+string 
+flow control -
+seq,if..else,loop
+range()
+functions - 
+....
+
+
+=======================================
+#Exception Handling
+
+
+try:
+    num1=int(input("Enter a number:"))
+    num2=int(input("Enter a number:"))
+    print(num1/num2)
+except ValueError:
+    print("Pass values in numeric only")
+except ZeroDivisionError:
+    print("Can not devide with zero")
+except Exception as e:
+    print("Something went Wrong,",e)
+else:
+    print("Program successfully Run!!!!")
+finally:
+    print("Always Run!!!!!!!!!")
+
+=================================
+******vvvvvvvvvvvvvvvvvvvvvvvIMP
+ls=[10,20,30,[100,200,300],60,[800,900]]
+
+>>> ls[0]
+10
+>>> ls[2]
+30
+>>> ls[3]
+[100, 200, 300]
+>>> ls[3][0]
+100
+>>> ls[3][2]
+300
+>>> ls[-1]
+[800, 900]
+>>> ls[-1][1]
+900
+>>> ls[-1][-1]
+900
+
+
+#input
+ls=[10,20,30,[100,200,300],60,[800,900]]
+
+#expected Output
+ls=[10,20,30,100,200,300,60,800,900]
+
+op_list=[]
+for x in ls:
+	if isinstance(x,list):
+		op_list.extend(x)
+	else:
+		op_list.append(x)
+
+print(op_list)
+[10, 20, 30, 100, 200, 300, 60, 800, 900]
+
+
+
+def list_flatten(ls):
+	op_list=[]
+	for x in ls:
+		if isinstance(x,list):
+			op_list.extend(x)
+		else:
+			op_list.append(x)
+		return op_list
+
+op_ls=list_flatten(ls)
+op_ls2=list_flatten(op_ls)
+	
+==================================
+1.procedure oriented
+2.functional
+sum
+diff
+
+3.Object oriented programming
+class
+object
+
+#main piller of OOP's
+encapuslation
+inheritance
+polymorphism
+Abstraction
+
+class - blueprint of an object 
+object - instance of class 
+
+
+#OOP's
+way to write rogram
+
+class Teacher:
+	school_name="ABC"
+	def notice(self):
+		print("Please submit student attdence")
+
+	def display(self):
+		print("We have working on this sat")
+
+class Student:
+	school_name="ABC"
+	def notice(self):
+		print("We have exam started from 1st March")
+	def attdence(self):
+		print("Student should have 75%+ attdence")
+
+#create an object
+t=Teacher()
+print(t.school_name)
+t.notice()
+t.display()
+
+s=Student()
+print(s.school_name)
+s.notice()
+s.attdence()
+
+====================================
+#Constructor - 
+special method which called while creating object .
+
+class Teacher:
+	school_name="ABC"
+	def __init__(self,school_name):
+		print("School Name is {}".format(school_name))
+
+	def notice(self,name):
+		print("Please submit student attdence of {}".format(name))
+
+	def display(self):
+		print("We have working on this sat")
+
+#create an object
+t=Teacher("ABC")
+t.notice("Karan")
+
+====================================================
+#Inheritance - 
+one object aquire properties of other object.
+
+simple / single
+
+
+
+multilevel 
+
+
+multiple 
+
+
+
+Hybrid
+==================================================
